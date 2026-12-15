@@ -1,0 +1,74 @@
+{
+  "overall": {
+    "video_only": {
+      "AUC": 0.8176833333333333,
+      "ACC": 0.71625,
+      "EER": 0.24791666666666665,
+      "EER_thr": 0.01287075038999319,
+      "N": 1600
+    },
+    "audio_only": {
+      "AUC": 0.801790625,
+      "ACC": 0.55625,
+      "EER": 0.27875,
+      "EER_thr": 0.0386304073035717,
+      "N": 1600
+    },
+    "sync_only": {
+      "AUC": 0.9978791666666667,
+      "ACC": 0.90125,
+      "EER": 0.005833333333333355,
+      "EER_thr": 0.07839106653864047,
+      "N": 1600
+    },
+    "simple_avg": {
+      "AUC": 0.9965708333333333,
+      "ACC": 0.77125,
+      "EER": 0.038333333333333344,
+      "EER_thr": 0.2291791987365158,
+      "N": 1600
+    },
+    "dynamic_fusion": {
+      "AUC": 0.9937885416666667,
+      "ACC": 0.946875,
+      "EER": 0.04666666666666664,
+      "EER_thr": 0.46953254342079165,
+      "N": 1600
+    }
+  },
+  "per_scenario_detect_rate_at_0.5": {
+    "genuine": {
+      "video_only": 0.975,
+      "audio_only": 0.98,
+      "sync_only": 0.9975,
+      "simple_avg": 1.0,
+      "dynamic_fusion": 0.96
+    },
+    "face_swap_only": {
+      "video_only": 0.92,
+      "audio_only": 0.02,
+      "sync_only": 0.84,
+      "simple_avg": 0.6875,
+      "dynamic_fusion": 0.9525
+    },
+    "voice_clone_only": {
+      "video_only": 0.045,
+      "audio_only": 0.595,
+      "sync_only": 0.77,
+      "simple_avg": 0.4375,
+      "dynamic_fusion": 0.875
+    },
+    "multimodal_combo": {
+      "video_only": 0.925,
+      "audio_only": 0.63,
+      "sync_only": 0.9975,
+      "simple_avg": 0.96,
+      "dynamic_fusion": 1.0
+    }
+  },
+  "evidence_log_verify": {
+    "clean_ok": true,
+    "tampered_ok": false,
+    "detected_bad_line": 2
+  }
+}

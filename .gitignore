@@ -1,0 +1,20 @@
+# Python & 虚拟环境
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# 原始与预处理数据集（体量大，可通过 tools/ 脚本按需复现下载）
+data/
+
+# 大体积训练权重与中间缓存（保留 runs/ 下的 JSON 指标文件）
+runs/**/*.pt
+runs/**/*.npz
+runs/*.jsonl
+
+# 仅保留端侧核心轻量化 ONNX 权重，忽略重型基线模型
+weights/resnet50_fp32.onnx
+weights/efficientnet_b0_fp32.onnx
+weights/sf_litenet_cmp_fp32.onnx
+weights/sf_litenet_fp32.onnx.data
+weights/rawaudio_lite_fp32.onnx

@@ -1,0 +1,32 @@
+{
+  "dataset": "CFAD Unseen Held-out (50 Real MagicConversa + 50 Fake FastHiFiGAN)",
+  "zero_shot": {
+    "AUC": 0.3440000000000001,
+    "ACC": 0.39,
+    "EER": 0.63,
+    "EER_thr": 0.6321357488632202,
+    "N": 100,
+    "fake_recall": 0.5
+  },
+  "bilingual_adapted": {
+    "AUC": 0.9995999999999999,
+    "ACC": 0.98,
+    "EER": 0.02000000000000001,
+    "EER_thr": 0.5702343583106995,
+    "N": 100,
+    "fake_recall": 0.98,
+    "real_spec": 0.98
+  },
+  "en_eval_after_adapt": {
+    "AUC": 0.9487166666666667,
+    "ACC": 0.696,
+    "EER": 0.09833333333333334,
+    "EER_thr": 0.0455549955368042,
+    "N": 1000
+  },
+  "AUC": 0.9995999999999999,
+  "EER": 0.02000000000000001,
+  "ACC": 0.98,
+  "tts_recall_at_0.5": 0.98,
+  "real_specificity_at_0.5": 0.98
+}

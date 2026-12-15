@@ -1,0 +1,76 @@
+{
+  "available_providers": [
+    "AzureExecutionProvider",
+    "CPUExecutionProvider"
+  ],
+  "models": {
+    "sf_litenet": {
+      "pt_logit": -6.646669864654541,
+      "params_M": 1.128281,
+      "fp32_cpu": {
+        "providers": [
+          "CPUExecutionProvider"
+        ],
+        "mean_ms": 1.43706000642851,
+        "p50_ms": 1.4266000362113118,
+        "p95_ms": 1.5626700245775282,
+        "fps": 695.865166051956,
+        "size_mb": 4.33970832824707,
+        "sample_out": -6.646661758422852
+      },
+      "int8_cpu": {
+        "providers": [
+          "CPUExecutionProvider"
+        ],
+        "mean_ms": 10.258847991935909,
+        "p50_ms": 10.435150004923344,
+        "p95_ms": 12.21626007463783,
+        "fps": 97.47683178326281,
+        "size_mb": 1.2857046127319336,
+        "sample_out": -7.778762340545654
+      },
+      "fp16_gpu": {
+        "device": "NVIDIA GeForce RTX 5060 Laptop GPU",
+        "mean_ms": 7.266633003018796,
+        "p50_ms": 7.18944997061044,
+        "p95_ms": 8.294865011703223,
+        "fps": 137.6153164174615,
+        "peak_vram_mb": 17.84130859375
+      }
+    },
+    "rawaudio_lite": {
+      "pt_logit": -2.4392783641815186,
+      "params_M": 0.576001,
+      "fp32_cpu": {
+        "providers": [
+          "CPUExecutionProvider"
+        ],
+        "mean_ms": 4.535550021100789,
+        "p50_ms": 4.47010004427284,
+        "p95_ms": 5.214535107370466,
+        "fps": 220.48042582436287,
+        "size_mb": 3.2954530715942383,
+        "sample_out": -2.439279794692993
+      },
+      "int8_cpu": {
+        "providers": [
+          "CPUExecutionProvider"
+        ],
+        "mean_ms": 9.361545015126467,
+        "p50_ms": 8.499800111167133,
+        "p95_ms": 11.99134512571618,
+        "fps": 106.81997452174734,
+        "size_mb": 0.9485359191894531,
+        "sample_out": -2.4821770191192627
+      },
+      "fp16_gpu": {
+        "device": "NVIDIA GeForce RTX 5060 Laptop GPU",
+        "mean_ms": 5.602188003249466,
+        "p50_ms": 5.449949996545911,
+        "p95_ms": 6.466629914939403,
+        "fps": 178.5016853093764,
+        "peak_vram_mb": 28.39892578125
+      }
+    }
+  }
+}
